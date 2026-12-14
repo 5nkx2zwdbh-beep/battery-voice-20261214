@@ -30,6 +30,11 @@ def validate(line):
         raise ValueError(f"anchors missing: {missing}")
     if "noon" not in lowered:
         raise ValueError("the flashlight lost its alibi")
+    # Receipts, not complaints: 400 lunch photos and a noon
+    # flashlight are choices the battery can itemise at 3%.
+    assert "400" in line and "photos" in lowered
+    assert "spent me" in lowered, "the battery keeps the ledger"
+    assert len(words) <= 25, "the cap is the contest rule"
     return line
 
 
